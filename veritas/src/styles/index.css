@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=Noto+Sans+Telugu:wght@400;600;700&display=swap");
+@import "./tailwind.css";
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  background: #f7f5f0;
+  color: #101828;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+:focus-visible {
+  outline: 2px solid #f5a623;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Signature element: the trust meter gauge used on ArticleCard / VeracityBadge */
+.trust-meter {
+  position: relative;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #dc2626 0%, #f5a623 50%, #0f766e 100%);
+}
+.trust-meter__marker {
+  position: absolute;
+  top: -3px;
+  width: 2px;
+  height: 12px;
+  background: #101828;
+  transform: translateX(-1px);
+}
+
+.font-telugu {
+  font-family: "Noto Sans Telugu", Inter, sans-serif;
+}

@@ -1,0 +1,42 @@
+{
+  "name": "veritas-news-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI & ML-Powered News Bias & Transparency Platform",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "ingest": "tsx scripts/run-ingest.ts",
+    "digest": "tsx scripts/run-digest.ts"
+  },
+  "dependencies": {
+    "next": "14.2.5",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "@anthropic-ai/sdk": "^0.27.0",
+    "rss-parser": "^3.13.0",
+    "nodemailer": "^6.9.14",
+    "twilio": "^5.2.2",
+    "node-cron": "^3.0.3",
+    "zod": "^3.23.8",
+    "nanoid": "^5.0.7",
+    "clsx": "^2.1.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4",
+    "@types/node": "^20.14.15",
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "@types/nodemailer": "^6.4.15",
+    "@types/node-cron": "^3.0.11",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.40",
+    "tailwindcss": "^3.4.7",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.2.5",
+    "prettier": "^3.3.3",
+    "tsx": "^4.16.5"
+  }
+}
